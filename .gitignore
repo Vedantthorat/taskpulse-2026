@@ -1,0 +1,15 @@
+node_modules
+dist
+.vite
+*.local
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+coverage
+.vscode/settings.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
